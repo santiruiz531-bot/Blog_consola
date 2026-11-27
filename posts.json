@@ -1,0 +1,155 @@
+[
+    {
+        "id": 1,
+        "titulo": "Aprende Python desde 0",
+        "contenido": "En este post veremos como empezar a programar con Python.",
+        "autor": {
+            "nombre": "Santiago Ruiz",
+            "bio": "Apasionado del deporte y la tecnologia, creador de contenido.",
+            "especialidad": "Python y tecnologia",
+            "redes_sociales": [
+                "@Santiago",
+                "https://miweb.com"
+            ]
+        },
+        "tags": [
+            "Python",
+            "Programacion",
+            "Desarrollo"
+        ],
+        "estado": "publicado"
+    },
+    {
+        "id": 2,
+        "titulo": "Recetas de cocina faciles",
+        "contenido": "Recetas rapidas y sencillas para cocinar todos los dias.",
+        "autor": {
+            "nombre": "Santiago Ruiz",
+            "bio": "Apasionado del deporte y la tecnologia, creador de contenido.",
+            "especialidad": "Python y tecnologia",
+            "redes_sociales": [
+                "@Santiago",
+                "https://miweb.com"
+            ]
+        },
+        "tags": [
+            "Cocina",
+            "Recetas",
+            "Faciles"
+        ],
+        "estado": "borrador"
+    },
+    {
+        "id": 3,
+        "titulo": "11 historico de Boca Juniors",
+        "contenido": "Repasamos el once ideal de la historia de Boca Juniors.",
+        "autor": {
+            "nombre": "Santiago Ruiz",
+            "bio": "Apasionado del deporte y la tecnologia, creador de contenido.",
+            "especialidad": "Python y tecnologia",
+            "redes_sociales": [
+                "@Santiago",
+                "https://miweb.com"
+            ]
+        },
+        "tags": [
+            "Deporte",
+            "Boca",
+            "Historia"
+        ],
+        "estado": "archivado"
+    },
+    {
+        "id": 4,
+        "titulo": "Organizando datos con listas y diccionarios",
+        "contenido": "Las listas y los diccionarios permiten organizar la informacion.",
+        "autor": {
+            "nombre": "Santiago Ruiz",
+            "bio": "Apasionado del deporte y la tecnologia, creador de contenido.",
+            "especialidad": "Python y tecnologia",
+            "redes_sociales": [
+                "@Santiago",
+                "https://miweb.com"
+            ]
+        },
+        "tags": [
+            "Python",
+            "Listas",
+            "Diccionarios"
+        ],
+        "estado": "publicado"
+    },
+    {
+        "id": 5,
+        "titulo": "Mi primer post sin contenido",
+        "contenido": "",
+        "autor": {
+            "nombre": "Santiago Ruiz",
+            "bio": "Apasionado del deporte y la tecnologia, creador de contenido.",
+            "especialidad": "Python y tecnologia",
+            "redes_sociales": [
+                "@Santiago",
+                "https://miweb.com"
+            ]
+        },
+        "tags": [
+            "Python"
+        ],
+        "estado": "borrador"
+    },
+    {
+        "id": 6,
+        "titulo": "Guia rapida de Django",
+        "contenido": "Django es un framework web creado con Python.",
+        "autor": {
+            "nombre": "Santiago Ruiz",
+            "bio": "Apasionado del deporte y la tecnologia, creador de contenido.",
+            "especialidad": "Python y tecnologia",
+            "redes_sociales": [
+                "@Santiago",
+                "https://miweb.com"
+            ]
+        },
+        "tags": "Django",
+        "estado": "publicado"
+    },
+    {
+        "id": 7,
+        "titulo": "Introduccion a Git",
+        "contenido": "Git permite guardar el historial de cambios de un proyecto.",
+        "autor": {
+            "nombre": "Santiago Ruiz",
+            "bio": "Apasionado del deporte y la tecnologia, creador de contenido.",
+            "especialidad": "Python y tecnologia",
+            "redes_sociales": [
+                "@Santiago",
+                "https://miweb.com"
+            ]
+        },
+        "tags": [
+            "Git",
+            "Herramientas"
+        ],
+        "estado": "pendiente"
+    },
+    {
+        "id": 8,
+        "titulo": "fortnite",
+        "contenido": "rankeds",
+        "autor": {
+            "nombre": "Santiago Ruiz",
+            "bio": "Apasionado del deporte y la tecnologia, creador de contenido.",
+            "especialidad": "Python y tecnologia",
+            "redes_sociales": [
+                "@Santiago",
+                "https://miweb.com"
+            ]
+        },
+        "tags": [
+            "fortnite",
+            "fncs",
+            "k1ng"
+        ],
+        "estado": "publicado"
+    }
+]
